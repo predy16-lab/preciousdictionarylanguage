@@ -1,12 +1,10 @@
 # preciousdictionarylanguage
-name: Shedrach Precious
+name: Shedrach Precious (Urhobo)
 matric No: BHU/26/04/09/0019
 
-name:Goodluck Peter
+name:Goodluck Peter (Legbo)
 matric no: BHU/26/04/09/0118
 
-name: Alexander Oluwafemi 
+name: Alexander Oluwafemi (Yoruba)
 matric no: BHU/26/04/10/0003
 
-name: Isaac Anthony Oche
-matric no: BHU/26/04/10/0023
